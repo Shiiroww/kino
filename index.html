@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0a0a0c">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Kino">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<title>Kino</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="mobile.css">
+</head>
+<body>
+<header class="nav" id="nav">
+  <button class="brand" data-go="home" aria-label="Accueil">
+    <span class="brand-mark"></span><span>Kino</span>
+  </button>
+  <nav class="tabs" id="tabs">
+    <button data-go="home">Accueil</button>
+    <button data-go="movie">Films</button>
+    <button data-go="tv">Séries</button>
+    <button data-go="mylist">Ma liste</button>
+  </nav>
+  <div class="nav-right">
+    <div class="seg" id="seg" role="tablist" aria-label="Service">
+      <span class="seg-thumb" id="segThumb"></span>
+      <button data-svc="all">Tout</button>
+      <button data-svc="netflix">Netflix</button>
+      <button data-svc="prime">Prime Video</button>
+      <button data-svc="disney">Disney+</button>
+    </div>
+    <button class="yt-btn" id="ytBtn" data-go="youtube" aria-label="YouTube" title="YouTube : vidéos françaises de plus de 30 min">
+      <svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="5.5" fill="#ff0033"/><path d="M11.2 5.6v8.8l7.4-4.4z" fill="#fff"/></svg><span>YouTube</span>
+    </button>
+    <label class="search" id="searchBox">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+      <input id="q" type="search" placeholder="Films, séries…" autocomplete="off" spellcheck="false">
+    </label>
+    <button class="accounts-btn" data-go="accounts" aria-label="Comptes" id="accountsBtn">
+      <span class="dot n"></span><span class="dot p"></span><span class="dot d"></span>
+    </button>
+    <button class="me-btn" id="meBtn" aria-label="Profil" aria-haspopup="menu"></button>
+    <button class="power-btn" id="powerBtn" aria-label="Réduire ou quitter Kino" title="Réduire ou quitter" aria-haspopup="menu"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v8"/><path d="M6.4 6.6a8 8 0 1 0 11.2 0"/></svg></button>
+  </div>
+</header>
+
+<main id="main"></main>
+
+<div class="sheet-wrap" id="sheet" hidden>
+  <div class="scrim" data-close></div>
+  <article class="sheet" id="sheetBody" role="dialog" aria-modal="true"></article>
+</div>
+
+<div class="me-menu" id="meMenu" role="menu" hidden></div>
+
+<div class="who" id="who" hidden>
+  <div class="who-inner" id="whoInner"></div>
+</div>
+
+<div class="toast" id="toast" role="status"></div>
+<script src="config.js"></script>
+<script src="mobile.js"></script>
+<script src="avatars/avatars.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
